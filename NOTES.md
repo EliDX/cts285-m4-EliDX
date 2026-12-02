@@ -1,6 +1,6 @@
 # NOTES: Three Layers
 
-Your name: Elijah Dixon
+Your name: Elijah Dixon.
 
 Fill each TODO. Write plain, short sentences. Do not delete the headings.
 
